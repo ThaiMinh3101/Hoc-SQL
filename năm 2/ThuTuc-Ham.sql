@@ -230,8 +230,8 @@ Go
 ---------------------------------------------------------------------------
 --Thủ tục không có tham số--
 --cau1--
-Create Proc sp_NVNSTD
-As
+Create sp_NVNSTD
+AsProc 
 	Select * from NHANVIEN
 	Order by NGSINH
 
